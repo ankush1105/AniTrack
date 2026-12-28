@@ -1,0 +1,125 @@
+:root {
+  --bg: #14161F;
+  --surface: #1D2030;
+  --surface-2: #262A3D;
+  --border: #2A2E44;
+  --text: #ECEEF6;
+  --muted: #A3A9C2;
+  --accent: #FF7A59;
+}
+
+body {
+    background-color: var(--bg);
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: var(--text);
+}
+
+.watching-text {
+    font-size: 2rem;
+    padding: 10px;
+}
+
+#nav-bar {
+    display: flex;
+    gap: 10px;
+    height: 50px;
+    background-color: var(--bg);
+    align-items: center;
+    justify-content: start;
+    border-bottom: 1px solid var(--border);
+}   
+
+.navLogo {
+    padding: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.nav-button {
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#search-box {
+    margin-left: auto;
+    margin-right: 20px;
+    padding: 5px 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    width: 20%;
+}
+
+#search-box:focus {
+    outline-color: transparent;
+}
+
+#main-container {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto 100px;
+}
+
+#watching-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.anime-card {
+    padding: 20px;
+    margin: 5px;
+    background-color: var(--surface-2);
+    display: grid;
+    gap: 15px;
+    grid-template-columns: 100px 80% 10%;
+    grid-template-rows: 100px 50px;
+    justify-content: center;
+    color: var(--text);
+    border-radius: 10px;
+}
+
+.anime-card > .card-cover {
+    grid-row-start: span 2;
+    border-radius: 10px;
+}
+
+.anime-card > h3 {
+    grid-area: 1 / 2 / 2/ auto;
+}
+.anime-card > p {
+    grid-area: 2/ 2/ 3/ auto;
+}
+
+.progress {
+    grid-row-start: 2;
+    grid-column-start: 2;
+}
+
+.addOneEpisode {
+    min-height: 50px;
+    min-width: 100px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--bg);
+    font-weight: bold;
+    cursor: pointer;
+    align-self: center;
+    grid-row: span 2;
+    margin-right: 40px;
+}
+
+#airing-container {
+    background-color: var(--surface-2);
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+
+#your-list {
+    grid-row-start: 2;
+    grid-column: span 2;
+}
