@@ -84,6 +84,7 @@ body {
     grid-row-start: span 2;
     border-radius: 10px;
     max-width: 150px;
+    min-width: 100px;
 }
 
 .anime-card > h3 {
@@ -149,5 +150,9 @@ body {
 
     #airing-container {
         margin: 10px;
+    }
+
+    .addOneEpisode {
+        margin: 0px;;
     }
 }
